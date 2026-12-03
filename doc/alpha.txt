@@ -51,7 +51,7 @@ config:
         -- use 'noautocmd' when setting 'alpha' buffer local options.
         -- this can help performance, but it will prevent the
         -- FileType autocmd from firing, which may break integration
-        -- with other plguins.
+        -- with other plugins.
         -- default: false (disabled)
         noautocmd = bool
 
