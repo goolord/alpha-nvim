@@ -1,7 +1,7 @@
 local utils = require("alpha.utils")
 local dashboard = require("alpha.themes.dashboard")
 
-local if_nil = vim.F.if_nil
+local if_nil = vim.nonnil and vim.nonnil or vim.F.if_nil
 
 local file_icons = {
     enabled = true,

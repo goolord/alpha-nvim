@@ -3,7 +3,7 @@ local alpha = {}
 -- business logic
 local abs = math.abs
 local concat = table.concat
-local if_nil = vim.F.if_nil
+local if_nil = vim.nonnil and vim.nonnil or vim.F.if_nil
 local list_extend = vim.list_extend
 local max = math.max
 local min = math.min
