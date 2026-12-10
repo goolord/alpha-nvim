@@ -1,4 +1,4 @@
-local if_nil = vim.F.if_nil
+local if_nil = vim.nonnil and vim.nonnil or vim.F.if_nil
 
 local default_terminal = {
     type = "terminal",

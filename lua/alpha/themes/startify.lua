@@ -3,7 +3,7 @@ local utils = require("alpha.utils")
 --- Mutable theme table; closures read fields here so user config (e.g. mru_sections) applies.
 local startify = {}
 
-local if_nil = vim.F.if_nil
+local if_nil = vim.nonnil and vim.nonnil or vim.F.if_nil
 local fnamemodify = vim.fn.fnamemodify
 
 local default_header = {
